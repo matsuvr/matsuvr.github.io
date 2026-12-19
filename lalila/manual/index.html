@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LaLiLa User Guide / ユーザーガイド</title>
+  <link rel="icon" type="image/png" href="assets/img/lalila-icon.png"/>
+  <style>
+    body { font-family: "Segoe UI", "Yu Gothic UI", -apple-system, sans-serif; margin: 0; background: #f4f7fb; color: #1f2937; }
+    main { max-width: 760px; margin: 48px auto; padding: 32px; background: #fff; border: 1px solid #d5e0ee; border-radius: 12px; box-shadow: 0 4px 18px rgba(15,35,66,0.08); }
+    .head { display: flex; align-items: center; gap: 16px; margin-bottom: 18px; }
+    .head img { width: 56px; height: 56px; border-radius: 14px; }
+    h1 { margin: 0; font-size: 1.6rem; color: #15396a; }
+    p { color: #526072; line-height: 1.7; }
+    ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; list-style: none; padding: 0; margin: 20px 0 0; }
+    li a { display: block; padding: 11px 14px; border: 1px solid #d5e0ee; border-radius: 8px; text-decoration: none; color: #15396a; font-weight: 600; background: #fafcff; text-align: center; }
+    li a:hover { border-color: #0078d4; background: #e8f1fb; }
+  </style>
+  <script>
+    (function () {
+      var avail = ["ja", "en", "zh-Hans", "zh-Hant", "ko", "es", "ar", "fr", "de", "it", "pt", "el", "nl", "pl", "vi"];
+      var saved = null;
+      try { saved = localStorage.getItem("lalila_manual_lang"); } catch (_) {}
+      function pick(tag) {
+        if (!tag) return null;
+        if (avail.indexOf(tag) !== -1) return tag;
+        var low = tag.replace("_", "-").toLowerCase();
+        if (low.indexOf("zh") === 0) {
+          if (low.indexOf("hant") !== -1 || low.indexOf("tw") !== -1 || low.indexOf("hk") !== -1 || low.indexOf("mo") !== -1) {
+            return avail.indexOf("zh-Hant") !== -1 ? "zh-Hant" : null;
+          }
+          return avail.indexOf("zh-Hans") !== -1 ? "zh-Hans" : null;
+        }
+        var base = low.split("-")[0];
+        for (var i = 0; i < avail.length; i++) {
+          if (avail[i].toLowerCase() === base) return avail[i];
+        }
+        return null;
+      }
+      var target = pick(saved);
+      if (!target) {
+        var langs = navigator.languages || [navigator.language || "ja"];
+        for (var j = 0; j < langs.length; j++) {
+          target = pick(langs[j]);
+          if (target) break;
+        }
+      }
+      if (!target) target = avail.indexOf("ja") !== -1 ? "ja" : avail[0];
+      if (target && !/[?&]choose=1/.test(window.location.search)) {
+        window.location.replace(target + "/index.html");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <main>
+    <div class="head">
+      <img src="assets/img/lalila-icon.png" alt="LaLiLa"/>
+      <div>
+        <h1>LaLiLa User Guide / ユーザーガイド</h1>
+      </div>
+    </div>
+    <p>表示する言語を選択してください。 / Choose your language:</p>
+    <ul><li><a href="ja/index.html" lang="ja" dir="ltr">日本語</a></li><li><a href="en/index.html" lang="en" dir="ltr">English</a></li><li><a href="zh-Hans/index.html" lang="zh-Hans" dir="ltr">简体中文</a></li><li><a href="zh-Hant/index.html" lang="zh-Hant" dir="ltr">繁體中文</a></li><li><a href="ko/index.html" lang="ko" dir="ltr">한국어</a></li><li><a href="es/index.html" lang="es" dir="ltr">Español</a></li><li><a href="ar/index.html" lang="ar" dir="rtl">العربية</a></li><li><a href="fr/index.html" lang="fr" dir="ltr">Français</a></li><li><a href="de/index.html" lang="de" dir="ltr">Deutsch</a></li><li><a href="it/index.html" lang="it" dir="ltr">Italiano</a></li><li><a href="pt/index.html" lang="pt" dir="ltr">Português</a></li><li><a href="el/index.html" lang="el" dir="ltr">Ελληνικά</a></li><li><a href="nl/index.html" lang="nl" dir="ltr">Nederlands</a></li><li><a href="pl/index.html" lang="pl" dir="ltr">Polski</a></li><li><a href="vi/index.html" lang="vi" dir="ltr">Tiếng Việt</a></li></ul>
+  </main>
+</body>
+</html>

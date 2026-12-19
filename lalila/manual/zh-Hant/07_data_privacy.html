@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" dir="ltr" data-lang="zh-Hant" data-page="07_data_privacy.html">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>7. 資料儲存與隱私權 — LaLiLa 使用者指南</title>
+  <meta name="description" content="本文件為音訊檔案管理程式 LaLiLa 的使用者指南，說明主要特色、各部位名稱與功能、資料夾分析、搜尋與試聽、編輯擬聲詞、多語言切換、Pro 版購買、資料儲存與疑難排解。"/>
+  <link rel="icon" type="image/png" href="../assets/img/lalila-icon.png"/>
+  <link rel="stylesheet" href="../assets/css/manual.css"/>
+</head>
+<body>
+  <header id="global-header">
+    <button id="menu-toggle" class="header-menu-btn" type="button" aria-label="目錄選單" aria-expanded="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <a class="header-brand" href="index.html">
+      <img src="../assets/img/lalila-icon.png" alt="LaLiLa"/>
+      <span class="header-brand-title">LaLiLa 使用者指南</span>
+    </a>
+    <div class="header-spacer"></div>
+    <div class="header-controls">
+      <div class="lang-select-wrap">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <select id="lang-select" aria-label="顯示語言"><option value="ja">日本語</option><option value="en">English</option><option value="zh-Hans">简体中文</option><option value="zh-Hant" selected>繁體中文</option><option value="ko">한국어</option><option value="es">Español</option><option value="ar">العربية</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="pt">Português</option><option value="el">Ελληνικά</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="vi">Tiếng Việt</option></select>
+      </div>
+      <button id="search-toggle" class="header-search-btn" type="button" aria-expanded="false" aria-controls="search-bar">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <span class="header-search-label">搜尋</span>
+      </button>
+    </div>
+  </header>
+
+  <div id="search-bar" role="search">
+    <div class="search-bar-inner">
+      <input id="search-field" type="search" placeholder="搜尋指南內容..." autocomplete="off"/>
+      <button id="search-clear-btn" type="button">清除</button>
+      <button id="search-close-btn" type="button">關閉</button>
+    </div>
+    <div id="search-results-panel"
+         data-no-results="找不到相符的項目。"
+         data-count-fmt="找到 {n} 筆結果"></div>
+  </div>
+
+  <div id="drawer-backdrop" class="drawer-backdrop"></div>
+  <div class="page-shell">
+    <nav id="drawer-nav" aria-label="目錄">
+      <ul class="drawer-menu"><li class="drawer-brand"><a href="index.html" class=""><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span>頂部</span></a></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="01_introduction.html">1. 簡介</a><button class="drawer-toggle-sub" type="button" aria-label="1. 簡介" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="01_introduction.html#features">1.1. 主要特色</a></li><li><a href="01_introduction.html#functions">1.2. 主要功能</a></li><li><a href="01_introduction.html#requirements">1.3. 系統需求與支援的音訊格式</a></li><li><a href="01_introduction.html#editions">1.4. 免費版與 Pro 版的差異</a></li><li><a href="01_introduction.html#notation">1.5. 本指南的標示規則</a></li><li><a href="01_introduction.html#cautions">1.6. 使用注意事項</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="02_interface.html">2. 各部位名稱與功能</a><button class="drawer-toggle-sub" type="button" aria-label="2. 各部位名稱與功能" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="02_interface.html#welcome-window">2.1. 啟動畫面（開始畫面）</a></li><li><a href="02_interface.html#main-window">2.2. 主畫面</a></li><li><a href="02_interface.html#dialogs">2.3. 對話方塊畫面</a></li><li><a href="02_interface.html#os-diff">2.4. Windows 版與 macOS 版的畫面差異</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="03_analyze.html">3. 開啟資料夾並進行分析</a><button class="drawer-toggle-sub" type="button" aria-label="3. 開啟資料夾並進行分析" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="03_analyze.html#open-folder">3.1. 開啟資料夾</a></li><li><a href="03_analyze.html#run-onomatopoeia">3.2. 為資料夾產生擬聲詞</a></li><li><a href="03_analyze.html#extract-lyrics">3.3. 擷取歌詞</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="04_search_preview.html">4. 搜尋與試聽音訊</a><button class="drawer-toggle-sub" type="button" aria-label="4. 搜尋與試聽音訊" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="04_search_preview.html#search">4.1. 以關鍵字搜尋與篩選</a></li><li><a href="04_search_preview.html#sort-columns">4.2. 排序與自訂清單顯示</a></li><li><a href="04_search_preview.html#preview-waveform">4.3. 搭配波形試聽音訊</a></li><li><a href="04_search_preview.html#track-details">4.4. 檢視音訊詳細資料</a></li><li><a href="04_search_preview.html#export-drag">4.5. 將音訊傳入其他應用程式</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="05_edit.html">5. 編輯擬聲詞</a><button class="drawer-toggle-sub" type="button" aria-label="5. 編輯擬聲詞" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="05_edit.html#edit-label">5.1. 修改擬聲詞</a></li><li><a href="05_edit.html#restore-label">5.2. 還原原始擬聲詞</a></li><li><a href="05_edit.html#concurrent-edit">5.3. 多視窗與共用資料夾編輯注意事項</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="06_language_pro.html">6. 切換語言與使用 Pro 版</a><button class="drawer-toggle-sub" type="button" aria-label="6. 切換語言與使用 Pro 版" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="06_language_pro.html#switch-language">6.1. 切換顯示語言與擬聲詞書寫形式</a></li><li><a href="06_language_pro.html#purchase">6.2. 購買 Pro 版以解除數量限制</a></li><li><a href="06_language_pro.html#restore-purchase">6.3. 回復購買項目</a></li></ul></li><li class="drawer-chapter open"><div class="drawer-chapter-row"><a class="drawer-chapter-link active" href="07_data_privacy.html">7. 資料儲存與隱私權</a><button class="drawer-toggle-sub" type="button" aria-label="7. 資料儲存與隱私權" aria-expanded="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="07_data_privacy.html#json-files">7.1. 分析結果檔（JSON）的運作機制</a></li><li><a href="07_data_privacy.html#paths">7.2. 設定與記錄檔儲存位置</a></li><li><a href="07_data_privacy.html#privacy">7.3. 隱私權與離線處理</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="08_troubleshooting.html">8. 疑難排解</a><button class="drawer-toggle-sub" type="button" aria-label="8. 疑難排解" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="08_troubleshooting.html#diagnostics">8.1. 確認診斷資訊與記錄檔</a></li><li><a href="08_troubleshooting.html#cases">8.2. 常見問題排查案例</a></li><li><a href="08_troubleshooting.html#support">8.3. 聯絡我們與支援窗口</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="09_appendix_shortcuts.html">9. 附錄 A：鍵盤快捷鍵</a><button class="drawer-toggle-sub" type="button" aria-label="9. 附錄 A：鍵盤快捷鍵" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="09_appendix_shortcuts.html#shortcuts-windows">9.1. Windows 版鍵盤操作</a></li><li><a href="09_appendix_shortcuts.html#shortcuts-macos">9.2. macOS 版鍵盤操作</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="10_appendix_languages.html">10. 附錄 B：支援語言與擬聲詞對照表</a><button class="drawer-toggle-sub" type="button" aria-label="10. 附錄 B：支援語言與擬聲詞對照表" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="10_appendix_languages.html#language-table">10.1. 支援語言與擬聲詞對照表</a></li><li><a href="10_appendix_languages.html#transliteration-rules">10.2. 延音、休止符與跨語言搜尋規則</a></li></ul></li></ul>
+    </nav>
+    <main class="content">
+      <div class="content-inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">頂部</a><span class="breadcrumb-sep">&rsaquo;</span><span>7. 資料儲存與隱私權</span></nav><h1 class="chapter-title">7. 資料儲存與隱私權</h1><p>本章說明本應用程式建立與讀取的檔案類型、儲存位置、已儲存結果的重複使用條件，以及隱私權處理方針。</p><div class="table-wrap"><table class="chapter-toc"><thead><tr><th>項目</th><th>說明</th></tr></thead><tbody><tr><td><a href="#json-files">7.1. 分析結果檔（JSON）的運作機制</a></td><td>說明 audio-labels.json 與 audio-lyrics.json 的用途、重複使用條件及刪除方式。</td></tr><tr><td><a href="#paths">7.2. 設定與記錄檔儲存位置</a></td><td>列出各作業系統的設定檔與診斷記錄檔路徑及輪替機制。</td></tr><tr><td><a href="#privacy">7.3. 隱私權與離線處理</a></td><td>說明資料處理原則、網路連線時機與分享記錄檔時的注意事項。</td></tr></tbody></table></div><section id="json-files"><h2 class="section-title">7.1. 分析結果檔（JSON）的運作機制</h2><p>本應用程式絕不修改原始音訊檔案，而是於開啟的資料夾內以輕量 JSON 伴隨檔案（sidecar）儲存分析結果，不使用外部資料庫或雲端服務。</p>
+<div class="table-wrap"><table><thead><tr><th>檔名</th><th>儲存內容</th><th>儲存位置</th></tr></thead><tbody><tr><td><code>audio-labels.json</code></td><td>各音訊的檔名、大小、修改時間、擬聲詞、音節時間點及手動修改內容（含修改前的 <code>original_cues</code>）</td><td>所開啟音訊資料夾的根目錄</td></tr><tr><td><code>audio-lyrics.json</code></td><td>各音訊的檔名、大小、修改時間及擷取出的歌詞片段</td><td>所開啟音訊資料夾的根目錄</td></tr></tbody></table></div>
+<h3 class="subsection-title" id="reuse-conditions">7.1.1. 重複使用已儲存結果的條件</h3>
+<ul><li>當儲存格式（Schema 版本）、檔名、檔案大小與修改時間皆相符時，系統會自動還原結果。</li><li>未手動編輯的擬聲詞亦須與內建模型識別碼（<code>model_sha256</code>）相符。若應用程式更新導致模型變更，僅會還原手動修改過的結果，未編輯項目則會列為重新分析對象。</li><li>若資料夾內已存有由 Pro 版或其他資料夾建立的 <code>audio-labels.json</code>，只要檔案資訊相符，即使在免費版中亦可檢視、搜尋與複製第 11 個以後的結果。</li></ul>
+<aside class="admonition tip" role="note"><svg class="admonition-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg><div class="admonition-body"><div class="admonition-title">提示</div><p>若要完全清除某資料夾的已儲存結果與手動修改，請先結束本應用程式，再刪除該資料夾中的 <code>audio-labels.json</code> 或 <code>audio-lyrics.json</code>。</p></div></aside></section>
+<section id="paths"><h2 class="section-title">7.2. 設定與記錄檔儲存位置</h2><p>顯示語言、排序設定、視窗配置與診斷記錄會依作業系統儲存於以下位置。購買 Pro 版前後設定皆會完整保留。</p>
+<div class="table-wrap"><table><thead><tr><th>種類</th><th>Windows</th><th>macOS</th></tr></thead><tbody><tr><td>顯示語言、排序與上次資料夾</td><td><code>%LOCALAPPDATA%\LaLiLa\settings.json</code></td><td><code>~/Library/Application Support/LaLiLa/settings.json</code></td></tr><tr><td>視窗位置、大小與欄寬（Windows）</td><td><code>%LOCALAPPDATA%\LaLiLa\winui.json</code></td><td>儲存於 macOS 標準偏好設定區域</td></tr><tr><td>診斷記錄</td><td><code>%LOCALAPPDATA%\LaLiLa\logs\LaLiLa.log</code></td><td><code>~/Library/Logs/LaLiLa/</code></td></tr></tbody></table></div>
+<aside class="admonition note" role="note"><svg class="admonition-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg><div class="admonition-body"><div class="admonition-title">注意</div><ul><li>於 Microsoft Store 版（MSIX）與 Mac App Store 版（App Sandbox）中，上述路徑可能由系統重新導向至應用程式專屬容器目錄。</li><li>診斷記錄每滿約 1 MiB 會自動輪替切換，並保留最近 3 代備份。結束應用程式後可刪除設定與記錄檔。</li></ul></div></aside></section>
+<section id="privacy"><h2 class="section-title">7.3. 隱私權與離線處理</h2><ul><li><strong>完全本機處理</strong>：產生擬聲詞與擷取歌詞皆於您的電腦本機執行。不使用麥克風，亦不向開發者自動傳送資料，不含廣告、行為分析或追蹤機制。</li><li><strong>發生網路通訊的情境</strong>：Microsoft Store 版與 Mac App Store 版均隨附分析模型，分析過程無須連線。僅在取得 Pro 版價格、購買、驗證或回復授權時，作業系統會與各商店通訊。付款資訊由商店處理，本應用程式絕不會取得信用卡號或密碼。</li><li><strong>分享時的注意事項</strong>：診斷資訊與記錄檔中可能包含開啟過的資料夾名稱或檔案路徑。提供予第三方或支援窗口前請務必先檢視內容。</li></ul></section>
+        <nav class="chapter-pager" aria-label="Pagination"><a class="pager-link prev" href="06_language_pro.html"><span class="pager-dir">上一章</span><span class="pager-title">6. 切換語言與使用 Pro 版</span></a><a class="pager-link next" href="08_troubleshooting.html"><span class="pager-dir">下一章</span><span class="pager-title">8. 疑難排解</span></a></nav>
+        <footer class="doc-footer">
+          <div>LaLiLa 使用者指南（支援 Windows / macOS）</div>
+          <div class="doc-footer-links">
+            <a href="07_data_privacy.html">隱私權政策</a>
+            <a href="08_troubleshooting.html#support">支援聯絡窗口</a>
+            <a href="../../privacy.html">Privacy Policy</a>
+          </div>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <div id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button id="lightbox-close" type="button" aria-label="關閉">&times;</button>
+    <div class="lightbox-content">
+      <div id="lightbox-stage" class="lightbox-stage"></div>
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script src="../assets/js/manual.js"></script>
+</body>
+</html>

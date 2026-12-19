@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr" data-lang="ja" data-page="05_edit.html">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>5. 擬音を編集する — LaLiLa ユーザーガイド</title>
+  <meta name="description" content="この文書は、音声ファイルマネージャー LaLiLa のユーザーガイドです。主な特長、各部の名称と機能、フォルダの解析、検索・試聴、擬音の編集、多言語切り替え、Pro 版の購入、データ保存、トラブルシューティングを説明します。"/>
+  <link rel="icon" type="image/png" href="../assets/img/lalila-icon.png"/>
+  <link rel="stylesheet" href="../assets/css/manual.css"/>
+</head>
+<body>
+  <header id="global-header">
+    <button id="menu-toggle" class="header-menu-btn" type="button" aria-label="目次メニュー" aria-expanded="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <a class="header-brand" href="index.html">
+      <img src="../assets/img/lalila-icon.png" alt="LaLiLa"/>
+      <span class="header-brand-title">LaLiLa ユーザーガイド</span>
+    </a>
+    <div class="header-spacer"></div>
+    <div class="header-controls">
+      <div class="lang-select-wrap">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <select id="lang-select" aria-label="表示言語"><option value="ja" selected>日本語</option><option value="en">English</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="ko">한국어</option><option value="es">Español</option><option value="ar">العربية</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="pt">Português</option><option value="el">Ελληνικά</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="vi">Tiếng Việt</option></select>
+      </div>
+      <button id="search-toggle" class="header-search-btn" type="button" aria-expanded="false" aria-controls="search-bar">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <span class="header-search-label">検索</span>
+      </button>
+    </div>
+  </header>
+
+  <div id="search-bar" role="search">
+    <div class="search-bar-inner">
+      <input id="search-field" type="search" placeholder="マニュアル内を検索..." autocomplete="off"/>
+      <button id="search-clear-btn" type="button">クリア</button>
+      <button id="search-close-btn" type="button">閉じる</button>
+    </div>
+    <div id="search-results-panel"
+         data-no-results="一致する項目が見つかりませんでした。"
+         data-count-fmt="{n} 件見つかりました"></div>
+  </div>
+
+  <div id="drawer-backdrop" class="drawer-backdrop"></div>
+  <div class="page-shell">
+    <nav id="drawer-nav" aria-label="目次">
+      <ul class="drawer-menu"><li class="drawer-brand"><a href="index.html" class=""><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span>TOP</span></a></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="01_introduction.html">1. はじめに</a><button class="drawer-toggle-sub" type="button" aria-label="1. はじめに" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="01_introduction.html#features">1.1. 主な特長</a></li><li><a href="01_introduction.html#functions">1.2. 主な機能</a></li><li><a href="01_introduction.html#requirements">1.3. 動作環境と対応ファイル形式</a></li><li><a href="01_introduction.html#editions">1.4. 無料版と Pro 版の違い</a></li><li><a href="01_introduction.html#notation">1.5. 本ガイドの表記</a></li><li><a href="01_introduction.html#cautions">1.6. ご使用上のご注意</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="02_interface.html">2. 各部の名称と機能</a><button class="drawer-toggle-sub" type="button" aria-label="2. 各部の名称と機能" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="02_interface.html#welcome-window">2.1. 起動画面（開始画面）</a></li><li><a href="02_interface.html#main-window">2.2. メイン画面</a></li><li><a href="02_interface.html#dialogs">2.3. ダイアログ画面</a></li><li><a href="02_interface.html#os-diff">2.4. Windows 版と macOS 版の画面の違い</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="03_analyze.html">3. フォルダを開いて解析する</a><button class="drawer-toggle-sub" type="button" aria-label="3. フォルダを開いて解析する" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="03_analyze.html#open-folder">3.1. フォルダを開く</a></li><li><a href="03_analyze.html#run-onomatopoeia">3.2. フォルダを擬音化する</a></li><li><a href="03_analyze.html#extract-lyrics">3.3. 歌詞を抽出する</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="04_search_preview.html">4. 音源を探して試聴する</a><button class="drawer-toggle-sub" type="button" aria-label="4. 音源を探して試聴する" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="04_search_preview.html#search">4.1. キーワードで検索・絞り込みする</a></li><li><a href="04_search_preview.html#sort-columns">4.2. 一覧を並べ替え・表示をカスタマイズする</a></li><li><a href="04_search_preview.html#preview-waveform">4.3. 波形を見ながら試聴する</a></li><li><a href="04_search_preview.html#track-details">4.4. 音源の詳細を確認する</a></li><li><a href="04_search_preview.html#export-drag">4.5. 他のアプリへ音源を渡す</a></li></ul></li><li class="drawer-chapter open"><div class="drawer-chapter-row"><a class="drawer-chapter-link active" href="05_edit.html">5. 擬音を編集する</a><button class="drawer-toggle-sub" type="button" aria-label="5. 擬音を編集する" aria-expanded="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="05_edit.html#edit-label">5.1. 擬音を書き換える</a></li><li><a href="05_edit.html#restore-label">5.2. 元の擬音に戻す</a></li><li><a href="05_edit.html#concurrent-edit">5.3. 複数ウィンドウ・共有フォルダでの編集時の注意</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="06_language_pro.html">6. 言語切り替えと Pro 版の利用</a><button class="drawer-toggle-sub" type="button" aria-label="6. 言語切り替えと Pro 版の利用" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="06_language_pro.html#switch-language">6.1. 表示言語と擬音表記を切り替える</a></li><li><a href="06_language_pro.html#purchase">6.2. Pro 版を購入して件数制限を解除する</a></li><li><a href="06_language_pro.html#restore-purchase">6.3. 購入を復元する</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="07_data_privacy.html">7. データ保存とプライバシー</a><button class="drawer-toggle-sub" type="button" aria-label="7. データ保存とプライバシー" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="07_data_privacy.html#json-files">7.1. 解析結果ファイル（JSON）の仕組み</a></li><li><a href="07_data_privacy.html#paths">7.2. 設定とログの保存場所</a></li><li><a href="07_data_privacy.html#privacy">7.3. プライバシーとオフライン処理</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="08_troubleshooting.html">8. トラブルシューティング</a><button class="drawer-toggle-sub" type="button" aria-label="8. トラブルシューティング" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="08_troubleshooting.html#diagnostics">8.1. 診断情報とログの確認</a></li><li><a href="08_troubleshooting.html#cases">8.2. トラブル対処事例</a></li><li><a href="08_troubleshooting.html#support">8.3. お問い合わせ・サポート窓口</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="09_appendix_shortcuts.html">9. 付録A、キーボードショートカット</a><button class="drawer-toggle-sub" type="button" aria-label="9. 付録A、キーボードショートカット" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="09_appendix_shortcuts.html#shortcuts-windows">9.1. Windows 版のキーボード操作</a></li><li><a href="09_appendix_shortcuts.html#shortcuts-macos">9.2. macOS 版のキーボード操作</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="10_appendix_languages.html">10. 付録B、対応言語と擬音表記一覧</a><button class="drawer-toggle-sub" type="button" aria-label="10. 付録B、対応言語と擬音表記一覧" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="10_appendix_languages.html#language-table">10.1. 対応言語と擬音表記の対照表</a></li><li><a href="10_appendix_languages.html#transliteration-rules">10.2. 伸ばし音・休符・検索のルール</a></li></ul></li></ul>
+    </nav>
+    <main class="content">
+      <div class="content-inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">TOP</a><span class="breadcrumb-sep">&rsaquo;</span><span>5. 擬音を編集する</span></nav><h1 class="chapter-title">5. 擬音を編集する</h1><p>本章では、解析された擬音を自分の感覚に合わせて手動で書き換える方法、元の擬音へ戻す手順、および複数ウィンドウや共有フォルダでの編集時の注意点を説明します。</p><div class="table-wrap"><table class="chapter-toc"><thead><tr><th>項目</th><th>説明</th></tr></thead><tbody><tr><td><a href="#edit-label">5.1. 擬音を書き換える</a></td><td>擬音の編集ダイアログを開いて日本語の擬音を保存する手順です。</td></tr><tr><td><a href="#restore-label">5.2. 元の擬音に戻す</a></td><td>手修正した擬音を自動解析時の結果へ戻す手順と、強調表示タイミングの扱いです。</td></tr><tr><td><a href="#concurrent-edit">5.3. 複数ウィンドウ・共有フォルダでの編集時の注意</a></td><td>同時書き込みの競合検知とロックファイルの扱いについて説明します。</td></tr></tbody></table></div><section id="edit-label"><h2 class="section-title">5.1. 擬音を書き換える</h2><p>読み込みや解析が終わった音源は、擬音を自由に編集できます。編集した内容は他の表示言語にも自動で翻字して反映されます。</p>
+<ol class="steps"><li><p>一覧で <span class="ui-label">「擬音（冒頭5秒）」</span> セルをダブルクリックするか、行を選んで ［<kbd>F2</kbd>］ キー（または波形右下の鉛筆ボタン）を押します。</p><figure class="manual-figure"><div class="figure-stage"><img src="../assets/screenshots/ja/edit.webp" alt="擬音の編集ダイアログ" decoding="async"/></div><figcaption><span class="fig-caption-text">図 5-1 擬音の編集ダイアログ</span><span class="zoom-hint">クリックで拡大</span></figcaption></figure></li><li><p>入力欄に日本語の擬音を入力します。空欄のまま保存すると「無音」として記録されます。</p></li><li><p><span class="ui-label">「保存」</span> をクリック（または ［<kbd>Enter</kbd>］ キーを押下）して確定します。取り消す場合は <span class="ui-label">「キャンセル」</span> または ［<kbd>Esc</kbd>］ キーを押します。</p></li></ol>
+<aside class="admonition tip" role="note"><svg class="admonition-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg><div class="admonition-body"><div class="admonition-title">補足</div><ul><li>保存処理中でも、別の曲の選択・検索・試聴を引き続き行えます。</li><li>手で修正した擬音は、同じフォルダを再解析したりモデルが更新されたりしても上書きされずに保持されます。</li></ul></div></aside></section>
+<section id="restore-label"><h2 class="section-title">5.2. 元の擬音に戻す</h2><p>手動で編集した項目には、変更前の擬音と発音時刻（<code>original_cues</code>）が保存されています。元の解析結果に戻す手順は次のとおりです。</p>
+<ol class="steps"><li><p>手修正した音源の擬音編集ダイアログを再度開きます（ダブルクリックまたは ［<kbd>F2</kbd>］ キー）。</p></li><li><p>ダイアログ内の <span class="ui-label">「元の擬音に戻す」</span> ボタンを押します。</p></li><li><p>入力欄が元の擬音に戻ったことを確認し、［<kbd>Enter</kbd>］ キー（または <span class="ui-label">「保存」</span>）で確定します。</p></li></ol>
+<aside class="admonition note" role="note"><svg class="admonition-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg><div class="admonition-body"><div class="admonition-title">注</div><p>編集後の擬音で音のコマ数が元の結果と同じ場合は元の発音時刻がそのまま使われ、コマ数が変わった場合は元の区間を新しいコマ数で等分して強調表示します。</p></div></aside></section>
+<section id="concurrent-edit"><h2 class="section-title">5.3. 複数ウィンドウ・共有フォルダでの編集時の注意</h2><p>同じフォルダを複数のウィンドウや共有フォルダ上の複数 PC から開いて編集する場合、先に保存された変更を上書きしないよう競合を検知します。</p>
+<aside class="admonition important" role="note"><svg class="admonition-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg><div class="admonition-body"><div class="admonition-title">重要</div><ul><li>別のウィンドウで同じ曲が先に変更された場合、古い状態の編集は保存されません。フォルダを再読み込み（［<kbd>F5</kbd>］ / ［<kbd>⌘</kbd>］+［<kbd>R</kbd>］）して最新の内容を確認してください。</li><li><span class="emph-warn">保存先に作成される .audio-labels.json.lock および .audio-lyrics.json.lock は同時書き込みを防ぐためのファイルです。使用中は削除しないでください。</span></li></ul></div></aside></section>
+        <nav class="chapter-pager" aria-label="Pagination"><a class="pager-link prev" href="04_search_preview.html"><span class="pager-dir">前の章</span><span class="pager-title">4. 音源を探して試聴する</span></a><a class="pager-link next" href="06_language_pro.html"><span class="pager-dir">次の章</span><span class="pager-title">6. 言語切り替えと Pro 版の利用</span></a></nav>
+        <footer class="doc-footer">
+          <div>LaLiLa ユーザーガイド（Windows / macOS 対応）</div>
+          <div class="doc-footer-links">
+            <a href="07_data_privacy.html">プライバシー</a>
+            <a href="08_troubleshooting.html#support">サポート窓口</a>
+            <a href="../../privacy.html">Privacy Policy</a>
+          </div>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <div id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button id="lightbox-close" type="button" aria-label="閉じる">&times;</button>
+    <div class="lightbox-content">
+      <div id="lightbox-stage" class="lightbox-stage"></div>
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script src="../assets/js/manual.js"></script>
+</body>
+</html>

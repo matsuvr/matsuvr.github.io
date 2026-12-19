@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr" data-lang="ko" data-page="10_appendix_languages.html">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>10. 부록 B. 지원 언어 및 의성어 표기 목록 — LaLiLa 사용자 가이드</title>
+  <meta name="description" content="이 문서는 오디오 파일 매니저 LaLiLa의 사용자 가이드입니다. 주요 특징, 각 부분의 명칭 및 기능, 폴더 분석, 검색 및 미리 듣기, 의성어 편집, 다국어 전환, Pro 버전 구입, 데이터 저장 및 문제 해결 방법을 안내합니다."/>
+  <link rel="icon" type="image/png" href="../assets/img/lalila-icon.png"/>
+  <link rel="stylesheet" href="../assets/css/manual.css"/>
+</head>
+<body>
+  <header id="global-header">
+    <button id="menu-toggle" class="header-menu-btn" type="button" aria-label="목차 메뉴" aria-expanded="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <a class="header-brand" href="index.html">
+      <img src="../assets/img/lalila-icon.png" alt="LaLiLa"/>
+      <span class="header-brand-title">LaLiLa 사용자 가이드</span>
+    </a>
+    <div class="header-spacer"></div>
+    <div class="header-controls">
+      <div class="lang-select-wrap">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <select id="lang-select" aria-label="표시 언어"><option value="ja">日本語</option><option value="en">English</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="ko" selected>한국어</option><option value="es">Español</option><option value="ar">العربية</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="pt">Português</option><option value="el">Ελληνικά</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="vi">Tiếng Việt</option></select>
+      </div>
+      <button id="search-toggle" class="header-search-btn" type="button" aria-expanded="false" aria-controls="search-bar">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <span class="header-search-label">검색</span>
+      </button>
+    </div>
+  </header>
+
+  <div id="search-bar" role="search">
+    <div class="search-bar-inner">
+      <input id="search-field" type="search" placeholder="매뉴얼 내 검색..." autocomplete="off"/>
+      <button id="search-clear-btn" type="button">지우기</button>
+      <button id="search-close-btn" type="button">닫기</button>
+    </div>
+    <div id="search-results-panel"
+         data-no-results="일치하는 항목을 찾을 수 없습니다."
+         data-count-fmt="{n}개 항목을 찾았습니다"></div>
+  </div>
+
+  <div id="drawer-backdrop" class="drawer-backdrop"></div>
+  <div class="page-shell">
+    <nav id="drawer-nav" aria-label="목차">
+      <ul class="drawer-menu"><li class="drawer-brand"><a href="index.html" class=""><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span>TOP</span></a></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="01_introduction.html">1. 시작하기</a><button class="drawer-toggle-sub" type="button" aria-label="1. 시작하기" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="01_introduction.html#features">1.1. 주요 특징</a></li><li><a href="01_introduction.html#functions">1.2. 주요 기능</a></li><li><a href="01_introduction.html#requirements">1.3. 동작 환경 및 지원 파일 형식</a></li><li><a href="01_introduction.html#editions">1.4. 무료 버전과 Pro 버전의 차이</a></li><li><a href="01_introduction.html#notation">1.5. 본 가이드의 표기 규칙</a></li><li><a href="01_introduction.html#cautions">1.6. 사용상 주의 사항</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="02_interface.html">2. 각 부분의 명칭 및 기능</a><button class="drawer-toggle-sub" type="button" aria-label="2. 각 부분의 명칭 및 기능" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="02_interface.html#welcome-window">2.1. 시작 화면</a></li><li><a href="02_interface.html#main-window">2.2. 메인 화면</a></li><li><a href="02_interface.html#dialogs">2.3. 대화 상자 화면</a></li><li><a href="02_interface.html#os-diff">2.4. Windows 버전과 macOS 버전의 화면 차이</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="03_analyze.html">3. 폴더를 열어 분석하기</a><button class="drawer-toggle-sub" type="button" aria-label="3. 폴더를 열어 분석하기" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="03_analyze.html#open-folder">3.1. 폴더 열기</a></li><li><a href="03_analyze.html#run-onomatopoeia">3.2. 폴더의 의성어 생성하기</a></li><li><a href="03_analyze.html#extract-lyrics">3.3. 가사 추출하기</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="04_search_preview.html">4. 오디오 검색 및 미리 듣기</a><button class="drawer-toggle-sub" type="button" aria-label="4. 오디오 검색 및 미리 듣기" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="04_search_preview.html#search">4.1. 키워드로 검색·필터링하기</a></li><li><a href="04_search_preview.html#sort-columns">4.2. 목록 정렬 및 표시 사용자 지정</a></li><li><a href="04_search_preview.html#preview-waveform">4.3. 파형을 보며 미리 듣기</a></li><li><a href="04_search_preview.html#track-details">4.4. 오디오 세부 정보 확인하기</a></li><li><a href="04_search_preview.html#export-drag">4.5. 다른 앱으로 오디오 파일 전달하기</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="05_edit.html">5. 의성어 편집하기</a><button class="drawer-toggle-sub" type="button" aria-label="5. 의성어 편집하기" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="05_edit.html#edit-label">5.1. 의성어 수정하기</a></li><li><a href="05_edit.html#restore-label">5.2. 원래 의성어로 복원하기</a></li><li><a href="05_edit.html#concurrent-edit">5.3. 여러 창·공유 폴더에서 편집할 때의 주의 사항</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="06_language_pro.html">6. 언어 전환 및 Pro 버전 이용</a><button class="drawer-toggle-sub" type="button" aria-label="6. 언어 전환 및 Pro 버전 이용" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="06_language_pro.html#switch-language">6.1. 표시 언어와 의성어 표기 전환하기</a></li><li><a href="06_language_pro.html#purchase">6.2. Pro 버전을 구입하여 파일 수 제한 해제하기</a></li><li><a href="06_language_pro.html#restore-purchase">6.3. 구입 항목 복원하기</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="07_data_privacy.html">7. 데이터 저장 및 개인정보 보호</a><button class="drawer-toggle-sub" type="button" aria-label="7. 데이터 저장 및 개인정보 보호" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="07_data_privacy.html#json-files">7.1. 분석 결과 파일(JSON)의 구조</a></li><li><a href="07_data_privacy.html#paths">7.2. 설정 및 로그 저장 위치</a></li><li><a href="07_data_privacy.html#privacy">7.3. 개인정보 보호 및 오프라인 처리</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="08_troubleshooting.html">8. 문제 해결</a><button class="drawer-toggle-sub" type="button" aria-label="8. 문제 해결" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="08_troubleshooting.html#diagnostics">8.1. 진단 정보 및 로그 확인</a></li><li><a href="08_troubleshooting.html#cases">8.2. 문제 해결 사례</a></li><li><a href="08_troubleshooting.html#support">8.3. 문의 및 지원 창구</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="09_appendix_shortcuts.html">9. 부록 A. 키보드 단축키</a><button class="drawer-toggle-sub" type="button" aria-label="9. 부록 A. 키보드 단축키" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="09_appendix_shortcuts.html#shortcuts-windows">9.1. Windows 버전 키보드 조작</a></li><li><a href="09_appendix_shortcuts.html#shortcuts-macos">9.2. macOS 버전 키보드 조작</a></li></ul></li><li class="drawer-chapter open"><div class="drawer-chapter-row"><a class="drawer-chapter-link active" href="10_appendix_languages.html">10. 부록 B. 지원 언어 및 의성어 표기 목록</a><button class="drawer-toggle-sub" type="button" aria-label="10. 부록 B. 지원 언어 및 의성어 표기 목록" aria-expanded="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="10_appendix_languages.html#language-table">10.1. 지원 언어 및 의성어 표기 대조표</a></li><li><a href="10_appendix_languages.html#transliteration-rules">10.2. 장음·쉼표·검색 규칙</a></li></ul></li></ul>
+    </nav>
+    <main class="content">
+      <div class="content-inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">TOP</a><span class="breadcrumb-sep">&rsaquo;</span><span>10. 부록 B. 지원 언어 및 의성어 표기 목록</span></nav><h1 class="chapter-title">10. 부록 B. 지원 언어 및 의성어 표기 목록</h1><p>이 부록에서는 본 앱이 지원하는 14개 언어(15개 표기)의 의성어 음역 규칙과 음높이별 표기 예시를 정리했습니다.</p><div class="table-wrap"><table class="chapter-toc"><thead><tr><th>항목</th><th>설명</th></tr></thead><tbody><tr><td><a href="#language-table">10.1. 지원 언어 및 의성어 표기 대조표</a></td><td>전체 15개 표기에 대해 낮은 음에서 높은 음으로의 변화와 ‘라라리라—’ 표기 예시를 보여 줍니다.</td></tr><tr><td><a href="#transliteration-rules">10.2. 장음·쉼표·검색 규칙</a></td><td>일본어와 기타 언어의 장음·쉼표 기호 차이 및 다국어 통합 검색 사양입니다.</td></tr></tbody></table></div><section id="language-table"><h2 class="section-title">10.1. 지원 언어 및 의성어 표기 대조표</h2><p>본 앱에서는 음높이가 올라갈수록 모음(또는 대응하는 음절 표기)이 변화합니다. 각 표시 언어별 표기 예시는 다음과 같습니다.</p>
+<div class="table-wrap"><table><thead><tr><th>언어(메뉴 표기)</th><th>낮은 음에서 높은 음으로(로루라레리)</th><th>예: 라라리라—</th></tr></thead><tbody><tr><td>日本語</td><td>ロルラレリ</td><td>ララリラー</td></tr><tr><td>English</td><td>Lo lu la leh lee</td><td>La la lee la—</td></tr><tr><td>简体中文</td><td>啰噜啦嘞哩</td><td>啦啦哩啦—</td></tr><tr><td>繁體中文</td><td>囉嚕啦嘞哩</td><td>啦啦哩啦—</td></tr><tr><td>한국어</td><td>로루라레리</td><td>라라리라—</td></tr><tr><td>Español</td><td>Lo lu la le li</td><td>La la li la—</td></tr><tr><td>العربية</td><td><span dir="rtl" lang="ar">لُو لُ لَا لِ لِي</span></td><td><span dir="rtl" lang="ar">لَا لَا لِي لَا—</span></td></tr><tr><td>Français</td><td>Lo lou la lé li</td><td>La la li la—</td></tr><tr><td>Deutsch</td><td>Lo lu la le li</td><td>La la li la—</td></tr><tr><td>Italiano</td><td>Lo lu la le li</td><td>La la li la—</td></tr><tr><td>Português</td><td>Lô lu la lê li</td><td>La la li la—</td></tr><tr><td>Ελληνικά</td><td>Λο λου λα λε λι</td><td>Λα λα λι λα—</td></tr><tr><td>Nederlands</td><td>Lo loe la le lie</td><td>La la lie la—</td></tr><tr><td>Polski</td><td>Lo lu la le li</td><td>La la li la—</td></tr><tr><td>Tiếng Việt</td><td>Lô lu la lê li</td><td>La la li la—</td></tr></tbody></table></div></section>
+<section id="transliteration-rules"><h2 class="section-title">10.2. 장음·쉼표·검색 규칙</h2><ul><li><strong>장음과 쉼표</strong>: 일본어에서는 ‘ー’(장음)와 ‘、’(쉼표)로 표기합니다. 일본어 이외의 언어에서는 소리를 끄는 구간을 ‘—’(엠 대시), 쉼표를 ‘·’(가운뎃점)으로 표기합니다(‘ン’이 쉼표로 기록된 경우에도 ‘·’로 표시합니다).</li><li><strong>재생 위치 동기화</strong>: 한 칸이 여러 문자로 표기되는 언어에서도 파형 위 발음 구간과 재생 위치의 대응은 모든 언어에서 동일합니다.</li><li><strong>다국어 통합 검색</strong>: 화면을 어떤 언어로 표시하고 있든 모든 언어의 의성어 표기와 일본어 히라가나로 검색할 수 있습니다. 대소문자, 공백, 아랍어 모음 기호 유무는 구분하지 않습니다.</li><li><strong>오른쪽에서 왼쪽(RTL) 표시</strong>: 아랍어 표시에서는 창 전체가 오른쪽에서 왼쪽으로 배치되지만, 파형 표시와 탐색 막대의 진행 방향은 왼쪽에서 오른쪽으로 유지됩니다.</li></ul></section>
+        <nav class="chapter-pager" aria-label="Pagination"><a class="pager-link prev" href="09_appendix_shortcuts.html"><span class="pager-dir">이전 장</span><span class="pager-title">9. 부록 A. 키보드 단축키</span></a></nav>
+        <footer class="doc-footer">
+          <div>LaLiLa 사용자 가이드(Windows / macOS 지원)</div>
+          <div class="doc-footer-links">
+            <a href="07_data_privacy.html">개인정보 처리방침</a>
+            <a href="08_troubleshooting.html#support">지원 문의</a>
+            <a href="../../privacy.html">Privacy Policy</a>
+          </div>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <div id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button id="lightbox-close" type="button" aria-label="닫기">&times;</button>
+    <div class="lightbox-content">
+      <div id="lightbox-stage" class="lightbox-stage"></div>
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script src="../assets/js/manual.js"></script>
+</body>
+</html>

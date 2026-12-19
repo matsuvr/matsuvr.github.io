@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" dir="ltr" data-lang="zh-Hant" data-page="06_language_pro.html">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>6. 切換語言與使用 Pro 版 — LaLiLa 使用者指南</title>
+  <meta name="description" content="本文件為音訊檔案管理程式 LaLiLa 的使用者指南，說明主要特色、各部位名稱與功能、資料夾分析、搜尋與試聽、編輯擬聲詞、多語言切換、Pro 版購買、資料儲存與疑難排解。"/>
+  <link rel="icon" type="image/png" href="../assets/img/lalila-icon.png"/>
+  <link rel="stylesheet" href="../assets/css/manual.css"/>
+</head>
+<body>
+  <header id="global-header">
+    <button id="menu-toggle" class="header-menu-btn" type="button" aria-label="目錄選單" aria-expanded="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <a class="header-brand" href="index.html">
+      <img src="../assets/img/lalila-icon.png" alt="LaLiLa"/>
+      <span class="header-brand-title">LaLiLa 使用者指南</span>
+    </a>
+    <div class="header-spacer"></div>
+    <div class="header-controls">
+      <div class="lang-select-wrap">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <select id="lang-select" aria-label="顯示語言"><option value="ja">日本語</option><option value="en">English</option><option value="zh-Hans">简体中文</option><option value="zh-Hant" selected>繁體中文</option><option value="ko">한국어</option><option value="es">Español</option><option value="ar">العربية</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="pt">Português</option><option value="el">Ελληνικά</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="vi">Tiếng Việt</option></select>
+      </div>
+      <button id="search-toggle" class="header-search-btn" type="button" aria-expanded="false" aria-controls="search-bar">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <span class="header-search-label">搜尋</span>
+      </button>
+    </div>
+  </header>
+
+  <div id="search-bar" role="search">
+    <div class="search-bar-inner">
+      <input id="search-field" type="search" placeholder="搜尋指南內容..." autocomplete="off"/>
+      <button id="search-clear-btn" type="button">清除</button>
+      <button id="search-close-btn" type="button">關閉</button>
+    </div>
+    <div id="search-results-panel"
+         data-no-results="找不到相符的項目。"
+         data-count-fmt="找到 {n} 筆結果"></div>
+  </div>
+
+  <div id="drawer-backdrop" class="drawer-backdrop"></div>
+  <div class="page-shell">
+    <nav id="drawer-nav" aria-label="目錄">
+      <ul class="drawer-menu"><li class="drawer-brand"><a href="index.html" class=""><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span>頂部</span></a></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="01_introduction.html">1. 簡介</a><button class="drawer-toggle-sub" type="button" aria-label="1. 簡介" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="01_introduction.html#features">1.1. 主要特色</a></li><li><a href="01_introduction.html#functions">1.2. 主要功能</a></li><li><a href="01_introduction.html#requirements">1.3. 系統需求與支援的音訊格式</a></li><li><a href="01_introduction.html#editions">1.4. 免費版與 Pro 版的差異</a></li><li><a href="01_introduction.html#notation">1.5. 本指南的標示規則</a></li><li><a href="01_introduction.html#cautions">1.6. 使用注意事項</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="02_interface.html">2. 各部位名稱與功能</a><button class="drawer-toggle-sub" type="button" aria-label="2. 各部位名稱與功能" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="02_interface.html#welcome-window">2.1. 啟動畫面（開始畫面）</a></li><li><a href="02_interface.html#main-window">2.2. 主畫面</a></li><li><a href="02_interface.html#dialogs">2.3. 對話方塊畫面</a></li><li><a href="02_interface.html#os-diff">2.4. Windows 版與 macOS 版的畫面差異</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="03_analyze.html">3. 開啟資料夾並進行分析</a><button class="drawer-toggle-sub" type="button" aria-label="3. 開啟資料夾並進行分析" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="03_analyze.html#open-folder">3.1. 開啟資料夾</a></li><li><a href="03_analyze.html#run-onomatopoeia">3.2. 為資料夾產生擬聲詞</a></li><li><a href="03_analyze.html#extract-lyrics">3.3. 擷取歌詞</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="04_search_preview.html">4. 搜尋與試聽音訊</a><button class="drawer-toggle-sub" type="button" aria-label="4. 搜尋與試聽音訊" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="04_search_preview.html#search">4.1. 以關鍵字搜尋與篩選</a></li><li><a href="04_search_preview.html#sort-columns">4.2. 排序與自訂清單顯示</a></li><li><a href="04_search_preview.html#preview-waveform">4.3. 搭配波形試聽音訊</a></li><li><a href="04_search_preview.html#track-details">4.4. 檢視音訊詳細資料</a></li><li><a href="04_search_preview.html#export-drag">4.5. 將音訊傳入其他應用程式</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="05_edit.html">5. 編輯擬聲詞</a><button class="drawer-toggle-sub" type="button" aria-label="5. 編輯擬聲詞" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="05_edit.html#edit-label">5.1. 修改擬聲詞</a></li><li><a href="05_edit.html#restore-label">5.2. 還原原始擬聲詞</a></li><li><a href="05_edit.html#concurrent-edit">5.3. 多視窗與共用資料夾編輯注意事項</a></li></ul></li><li class="drawer-chapter open"><div class="drawer-chapter-row"><a class="drawer-chapter-link active" href="06_language_pro.html">6. 切換語言與使用 Pro 版</a><button class="drawer-toggle-sub" type="button" aria-label="6. 切換語言與使用 Pro 版" aria-expanded="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="06_language_pro.html#switch-language">6.1. 切換顯示語言與擬聲詞書寫形式</a></li><li><a href="06_language_pro.html#purchase">6.2. 購買 Pro 版以解除數量限制</a></li><li><a href="06_language_pro.html#restore-purchase">6.3. 回復購買項目</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="07_data_privacy.html">7. 資料儲存與隱私權</a><button class="drawer-toggle-sub" type="button" aria-label="7. 資料儲存與隱私權" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="07_data_privacy.html#json-files">7.1. 分析結果檔（JSON）的運作機制</a></li><li><a href="07_data_privacy.html#paths">7.2. 設定與記錄檔儲存位置</a></li><li><a href="07_data_privacy.html#privacy">7.3. 隱私權與離線處理</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="08_troubleshooting.html">8. 疑難排解</a><button class="drawer-toggle-sub" type="button" aria-label="8. 疑難排解" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="08_troubleshooting.html#diagnostics">8.1. 確認診斷資訊與記錄檔</a></li><li><a href="08_troubleshooting.html#cases">8.2. 常見問題排查案例</a></li><li><a href="08_troubleshooting.html#support">8.3. 聯絡我們與支援窗口</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="09_appendix_shortcuts.html">9. 附錄 A：鍵盤快捷鍵</a><button class="drawer-toggle-sub" type="button" aria-label="9. 附錄 A：鍵盤快捷鍵" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="09_appendix_shortcuts.html#shortcuts-windows">9.1. Windows 版鍵盤操作</a></li><li><a href="09_appendix_shortcuts.html#shortcuts-macos">9.2. macOS 版鍵盤操作</a></li></ul></li><li class="drawer-chapter"><div class="drawer-chapter-row"><a class="drawer-chapter-link" href="10_appendix_languages.html">10. 附錄 B：支援語言與擬聲詞對照表</a><button class="drawer-toggle-sub" type="button" aria-label="10. 附錄 B：支援語言與擬聲詞對照表" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button></div><ul class="drawer-sub"><li><a href="10_appendix_languages.html#language-table">10.1. 支援語言與擬聲詞對照表</a></li><li><a href="10_appendix_languages.html#transliteration-rules">10.2. 延音、休止符與跨語言搜尋規則</a></li></ul></li></ul>
+    </nav>
+    <main class="content">
+      <div class="content-inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">頂部</a><span class="breadcrumb-sep">&rsaquo;</span><span>6. 切換語言與使用 Pro 版</span></nav><h1 class="chapter-title">6. 切換語言與使用 Pro 版</h1><p>本章說明如何切換顯示語言與擬聲詞書寫形式，以及購買或回復 Pro 版以解除免費額度（每個資料夾各 10 個檔案）上限的步驟。</p><div class="table-wrap"><table class="chapter-toc"><thead><tr><th>項目</th><th>說明</th></tr></thead><tbody><tr><td><a href="#switch-language">6.1. 切換顯示語言與擬聲詞書寫形式</a></td><td>說明 14 種語言・15 種書寫形式的即時切換，以及阿拉伯文 RTL 版面行為。</td></tr><tr><td><a href="#purchase">6.2. 購買 Pro 版以解除數量限制</a></td><td>說明透過 Microsoft Store 或 Mac App Store 單次購買 Pro 版的步驟。</td></tr><tr><td><a href="#restore-purchase">6.3. 回復購買項目</a></td><td>說明重新安裝、於其他電腦使用或等待購買授權生效時回復購買項目的步驟。</td></tr></tbody></table></div><section id="switch-language"><h2 class="section-title">6.1. 切換顯示語言與擬聲詞書寫形式</h2><p>從啟動畫面及主畫面的語言選單，可隨時切換 14 種語言・15 種書寫形式（日文、英文、簡體中文、繁體中文、韓文、西班牙文、阿拉伯文、法文、德文、義大利文、葡萄牙文、希臘文、荷蘭文、波蘭文、越南文）。</p>
+<ol class="steps"><li><p>Windows 版請按一下右上角的語言下拉式選單，macOS 版請按一下工具列中的 <span class="ui-label">「文A」</span> 圖示。</p></li><li><p>選取所需語言後，介面文字、清單中的擬聲詞、波形上的音節、播放強調顯示以及 <span class="ui-label">「複製擬聲詞」</span> 的輸出皆會立即切換。</p></li></ol>
+<figure class="manual-figure"><div class="figure-stage"><img src="../assets/screenshots/ar/main.webp" alt="阿拉伯文 RTL 版面下的 LaLiLa 主畫面" decoding="async"/></div><figcaption><span class="fig-caption-text">圖 6-1 選取阿拉伯文（العربية）時的由右至左（RTL）版面顯示範例</span><span class="zoom-hint">按一下放大</span></figcaption></figure>
+<aside class="admonition note" role="note"><svg class="admonition-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg><div class="admonition-body"><div class="admonition-title">注意</div><ul><li>由於應用程式內部儲存日文推論結果與發聲時間，並於顯示時即時轉寫為各語言，切換語言無須重新分析。</li><li>選取阿拉伯文（<span dir="rtl" lang="ar">العربية</span>）時，整體視窗會切換為由右至左（RTL）配置，但波形與進度列的時間軸仍維持由左至右前進，以符合音樂判讀習慣。</li><li>檔名與音訊中繼資料標籤會維持原文顯示。各語言的擬聲詞範例請參閱「<a href="10_appendix_languages.html">10. 附錄 B：支援語言與擬聲詞對照表</a>」。</li></ul></div></aside></section>
+<section id="purchase"><h2 class="section-title">6.2. 購買 Pro 版以解除數量限制</h2><p>LaLiLa Pro 為單次買斷（無須支付月費）。購買後，所有資料夾的產生擬聲詞與擷取歌詞 10 個檔案上限皆會解除。售價將於購買畫面依各商店當地貨幣顯示。</p>
+<ol class="steps"><li><p>Windows 版請選擇視窗頂部的 <span class="ui-label">「Pro」</span> → <span class="ui-label">「解除數量限制…」</span>，macOS 版請選擇選單列的 <span class="ui-label">「LaLiLa」</span> → <span class="ui-label">「解除數量限制…」</span>。若已達免費額度（10 個檔案）且仍有未處理檔案，亦可直接按一下視窗下方顯示的 <span class="ui-label">「解除數量限制」</span> 連結開啟。</p><figure class="manual-figure"><div class="figure-stage"><img src="../assets/screenshots/zh-Hant/pro.webp" alt="解除數量限制對話方塊" decoding="async"/></div><figcaption><span class="fig-caption-text">圖 6-2 「解除數量限制」對話方塊</span><span class="zoom-hint">按一下放大</span></figcaption></figure></li><li><p>確認顯示的價格與內容後，按一下 <span class="ui-label">「購買」</span>，並依 Microsoft Store 或 App Store 畫面指示完成付款。</p></li><li><p>購買確認後，目前開啟的資料夾、搜尋條件、選取狀態與編輯內容皆會保留，並可立即處理其餘音訊檔案。若取消購買，仍可繼續使用免費版。</p></li></ol></section>
+<section id="restore-purchase"><h2 class="section-title">6.3. 回復購買項目</h2><p>若重新安裝應用程式、在登入同一帳號的其他電腦上使用，或正在等待剛完成購買的授權生效，請勿重複購買，請依下列步驟回復購買項目。</p>
+<div class="table-wrap"><table><thead><tr><th>作業系統</th><th>回復步驟</th></tr></thead><tbody><tr><td>Windows</td><td>以購買時使用的同一 Microsoft 帳戶登入 Microsoft Store 後，於本應用程式頂部選擇 <span class="ui-label">「Pro」</span> → <span class="ui-label">「回復購買項目」</span>。</td></tr><tr><td>macOS</td><td>以購買時使用的同一 Apple Account 登入後，於選單列選擇 <span class="ui-label">「LaLiLa」</span> → <span class="ui-label">「回復購買項目」</span>。</td></tr></tbody></table></div>
+<aside class="admonition note" role="note"><svg class="admonition-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg><div class="admonition-body"><div class="admonition-title">注意</div><ul><li>若仍在等待購買核准或授權生效，請勿重複購買，請稍候片刻再嘗試 <span class="ui-label">「回復購買項目」</span>。</li><li>Windows 版會在啟動時、返回應用程式視窗時以及授權狀態變更時自動重新檢查授權；離線時則會使用 Windows 所保留的有效授權。</li></ul></div></aside></section>
+        <nav class="chapter-pager" aria-label="Pagination"><a class="pager-link prev" href="05_edit.html"><span class="pager-dir">上一章</span><span class="pager-title">5. 編輯擬聲詞</span></a><a class="pager-link next" href="07_data_privacy.html"><span class="pager-dir">下一章</span><span class="pager-title">7. 資料儲存與隱私權</span></a></nav>
+        <footer class="doc-footer">
+          <div>LaLiLa 使用者指南（支援 Windows / macOS）</div>
+          <div class="doc-footer-links">
+            <a href="07_data_privacy.html">隱私權政策</a>
+            <a href="08_troubleshooting.html#support">支援聯絡窗口</a>
+            <a href="../../privacy.html">Privacy Policy</a>
+          </div>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <div id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button id="lightbox-close" type="button" aria-label="關閉">&times;</button>
+    <div class="lightbox-content">
+      <div id="lightbox-stage" class="lightbox-stage"></div>
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script src="../assets/js/manual.js"></script>
+</body>
+</html>
