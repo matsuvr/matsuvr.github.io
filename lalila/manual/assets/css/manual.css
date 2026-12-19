@@ -899,11 +899,10 @@ figure.manual-figure figcaption {
   flex-shrink: 0;
 }
 .cover-category {
-  font-size: 0.92rem;
+  font-size: 0.96rem;
   font-weight: 700;
   color: var(--brand-accent);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
 }
 .cover-product {
   font-size: 2.2rem;
